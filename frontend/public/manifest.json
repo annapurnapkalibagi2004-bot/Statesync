@@ -1,0 +1,10 @@
+{
+  "name": "StateSync Web – Websites That Resume Themselves",
+  "short_name": "StateSync",
+  "description": "Cross-device workflow recovery, offline state persistence, and intelligent conflict resolution.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0f172a",
+  "theme_color": "#2563eb",
+  "icons": []
+}
